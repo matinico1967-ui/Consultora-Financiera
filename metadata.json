@@ -1,0 +1,8 @@
+{
+  "name": "Allfinance — Catálogo Virtual Financiero",
+  "description": "Catálogo virtual interactivo de servicios financieros, inversiones, tesorería y cumplimiento normativo PLA/FT de Allfinance en Av. del Libertador 7208, CABA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
